@@ -21,5 +21,5 @@ npm run preview
 ## Highlights
 
 - Paper, Midnight, and Signal themes, with the selected theme saved in the browser.
-- Interactive Three.js mug preview and draggable skills globe.
+- Interactive Three.js mug preview and draggable skills globe.0
 - Responsive layouts, scroll reveals, and reduced-motion support.
